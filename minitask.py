@@ -2,7 +2,10 @@
 
 
 def add_task(tasks, title):
-    tasks.append(title)
+    """Store the trimmed title. Blank titles raise ValueError."""
+    if not title.strip():
+        raise ValueError("Task title cannot be empty")
+    tasks.append(title.strip())
     return tasks
 
 
