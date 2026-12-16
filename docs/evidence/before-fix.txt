@@ -1,0 +1,25 @@
+.FF                                                                      [100%]
+=================================== FAILURES ===================================
+____________________ test_remove_missing_task_returns_false ____________________
+
+sample_tasks = ['Read', 'Practice', 'Review']
+
+    def test_remove_missing_task_returns_false(sample_tasks):
+        before = list(sample_tasks)
+>       assert remove_task(sample_tasks, "Sleep") is False
+E       AssertionError: assert True is False
+E        +  where True = remove_task(['Read', 'Practice', 'Review'], 'Sleep')
+
+test_minitask.py:71: AssertionError
+__________________ test_remove_from_empty_list_returns_false ___________________
+
+    def test_remove_from_empty_list_returns_false():
+>       assert remove_task([], "Read") is False
+E       AssertionError: assert True is False
+E        +  where True = remove_task([], 'Read')
+
+test_minitask.py:76: AssertionError
+=========================== short test summary info ============================
+FAILED test_minitask.py::test_remove_missing_task_returns_false - AssertionEr...
+FAILED test_minitask.py::test_remove_from_empty_list_returns_false - Assertio...
+2 failed, 1 passed, 12 deselected in 0.02s
