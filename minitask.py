@@ -13,6 +13,14 @@ def count_tasks(tasks):
     return len(tasks)
 
 
+def remove_task(tasks, title):
+    """Remove the first matching title. Return False if it is missing."""
+    if title not in tasks:
+        return False
+    tasks.remove(title)
+    return True
+
+
 if __name__ == "__main__":
     tasks = []
     add_task(tasks, "Read chapter 1")
