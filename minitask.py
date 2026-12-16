@@ -25,4 +25,4 @@ if __name__ == "__main__":
     tasks = []
     add_task(tasks, "Read chapter 1")
     print(tasks)
-    print("Task count:", count_tasks(tasks))
+    print("Total tasks:", count_tasks(tasks))
